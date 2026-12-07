@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" role="img" aria-label="Bâtiment livré et casque de chantier">
+<rect width="240" height="160" rx="14" fill="#f3f6fa"/>
+<path d="M30 140 V62 L82 36 L134 62 V140 Z" fill="#fff" stroke="#1e366d" stroke-width="2.5" stroke-linejoin="round"/>
+<g fill="#e8eef6" stroke="#1e366d" stroke-width="1.8"><rect x="46" y="72" width="18" height="16"/><rect x="100" y="72" width="18" height="16"/><rect x="46" y="98" width="18" height="16"/><rect x="100" y="98" width="18" height="16"/></g>
+<rect x="72" y="108" width="20" height="32" fill="#e3eedc" stroke="#1b4f08" stroke-width="2"/>
+<path d="M16 140 H226" stroke="#1e366d" stroke-width="2"/>
+<path d="M152 116 a30 30 0 0 1 60 0 Z" fill="#1b4f08"/>
+<rect x="144" y="114" width="76" height="9" rx="4" fill="#1b4f08"/>
+<path d="M182 88 V108" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+<circle cx="198" cy="46" r="18" fill="#1e366d"/>
+<path d="M189 46 l6 6 l12 -13" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,60 +1,47 @@
-# Site EBAS – Bureau d'études structure
+# Site EBAS – Bureau d'études structure & maîtrise d'œuvre
 
-Site vitrine statique (HTML / CSS / JavaScript, sans dépendance ni étape de compilation).
+Site statique (HTML / CSS / JavaScript), publié avec GitHub Pages sur https://ebas-ingenierie.fr.
 
-## Structure
+## Pages
+
+| Fichier | Onglet |
+|---|---|
+| `index.html` | Accueil (animation pinceau + bâtiment, 3 boutons) |
+| `a-propos.html` | À propos |
+| `bureau-etudes.html` | Bureau d'étude structure (6 domaines + images) |
+| `maitrise-oeuvre.html` | Maître d'œuvre (4 piliers) |
+| `realisations.html` | Réalisations |
+| `contact.html` | Contact (formulaire Formspree, 2 adresses, cartes) |
+| `mentions-legales.html` | Mentions légales (français uniquement) |
+
+La navigation se fait uniquement au clic : aucune redirection ni changement de page automatique.
+
+## Charte
+
+- Titres : Cinzel Decorative, vert `#1B4F08`
+- Sous-titres : The Seasons (police commerciale, remplacée par Playfair Display tant qu'elle n'est pas fournie), noir, gras
+- Texte : Lato, noir
+- Barres décoratives : bleu égyptien `#1E366D`
+
+## Fichiers techniques
 
 ```
-index.html            Page d'accueil (accueil, à propos, services, contact)
-mentions-legales.html Mentions légales (à compléter)
-css/style.css         Styles (couleurs dans les variables :root)
-js/main.js            Menu mobile, lien actif, envoi du formulaire
-js/i18n.js            Traductions FR / EN / ES (sélecteur de langue dans l'en-tête)
-css/i18n.css          Styles du sélecteur de langue
-assets/logo-ebas.jpg  Logo
+css/style.css        Styles (variables de couleurs et polices en tête de fichier)
+js/i18n.js           Traductions FR / EN / ES (les clés data-i18n des pages)
+js/main.js           Menu mobile, agrandissement des images, formulaire
+js/hero.js           Animation de la page d'accueil
+assets/hero.webp     Photo d'accueil ; assets/hero-sketch.webp = version « dessin technique »
+assets/bet/          Images du Bureau d'étude
+assets/moe/          Illustrations des piliers de maîtrise d'œuvre
 ```
+
+## Langues
+
+Boutons FR / EN / ES dans l'en-tête, choix mémorisé dans le navigateur. Le slogan « Unis pour bâtir l'art de demain » reste en français dans les trois langues. Pour modifier un texte, changer la valeur dans `js/i18n.js` **et** le texte français par défaut dans la page HTML.
 
 ## Aperçu local
-
-Ouvrir `index.html` dans un navigateur, ou lancer un petit serveur :
 
 ```
 python3 -m http.server 8000
 ```
-
-puis aller sur http://localhost:8000.
-
-## Langues
-
-Le site est en français, anglais et espagnol. Le visiteur choisit la langue avec les boutons FR / EN / ES ; le choix est mémorisé dans le navigateur. Pour modifier un texte, changer la valeur correspondante dans `js/i18n.js` (les clés sont identiques dans les trois langues) et l'attribut `data-i18n` correspondant dans `index.html`.
-
-Les mentions légales restent en français.
-
-## Formulaire de contact
-
-Le formulaire envoie les messages vers [Formspree](https://formspree.io) (gratuit pour un faible volume) :
-
-1. Créer un formulaire sur formspree.io et récupérer son identifiant (`https://formspree.io/f/xxxxxxx`).
-2. Remplacer `VOTRE_ID` dans l'attribut `action` du formulaire dans `index.html`.
-
-Tant que `VOTRE_ID` n'est pas remplacé, le site affiche un message invitant à écrire par email.
-
-## Carte
-
-La carte Google Maps pointe sur : 24 rue Voltaire, 78390 Bois-d'Arcy. Modifier l'adresse dans le `src` de l'iframe et dans le lien « Itinéraire » si elle change.
-
-## Mise en ligne (GitHub Pages)
-
-1. Pousser ce dépôt sur GitHub.
-2. Dans le dépôt : Settings → Pages → Source : « Deploy from a branch », branche `main`, dossier `/ (root)`.
-3. Le site est alors disponible à l'adresse `https://<utilisateur>.github.io/<nom-du-depot>/`.
-
-Pour un nom de domaine personnalisé (ex. ebas-structure.fr), ajouter un fichier `CNAME` à la racine et configurer le DNS chez le registrar.
-
-## À compléter avant mise en ligne
-
-- Mentions légales (SIREN/SIRET, forme juridique, responsable de publication, hébergeur).
-- Identifiant Formspree.
-- Vidéo de fond : ajouter `assets/hero.mp4` (sinon le dégradé s'affiche).
-- Vérifier les textes de la section « Maîtrise d'œuvre » et les formulations de la section « À propos ».
-- Remplacer le logo par une version haute résolution si disponible (le fichier actuel fait 500 × 500 px).
+puis http://localhost:8000.

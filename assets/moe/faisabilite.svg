@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" role="img" aria-label="Plan de site et loupe">
+<rect width="240" height="160" rx="14" fill="#f3f6fa"/>
+<g fill="none" stroke="#1e366d" stroke-width="1.6" opacity=".4">
+<path d="M14 34 C60 14 100 49 150 29 S215 24 228 39"/>
+<path d="M14 54 C60 34 100 69 150 49 S215 44 228 59"/>
+<path d="M14 142 C60 122 100 150 150 134 S215 128 228 140"/>
+</g>
+<rect x="34" y="66" width="116" height="64" fill="none" stroke="#1e366d" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="58" y="80" width="56" height="36" fill="#e3eedc" stroke="#1b4f08" stroke-width="2.5"/>
+<path d="M58 98 H114 M86 80 V116" stroke="#1b4f08" stroke-width="1.5"/>
+<circle cx="176" cy="88" r="26" fill="#fff" stroke="#1e366d" stroke-width="4"/>
+<path d="M195 107 L216 128" stroke="#1e366d" stroke-width="8" stroke-linecap="round"/>
+<path d="M164 90 l8 8 l16 -18" fill="none" stroke="#1b4f08" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

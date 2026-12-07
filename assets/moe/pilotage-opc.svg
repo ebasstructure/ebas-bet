@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" role="img" aria-label="Planning et autorisations">
+<rect width="240" height="160" rx="14" fill="#f3f6fa"/>
+<rect x="24" y="22" width="66" height="58" rx="6" fill="#fff" stroke="#1e366d" stroke-width="2.5"/>
+<path d="M24 36 H90" stroke="#1e366d" stroke-width="2.5"/>
+<path d="M40 16 V28 M74 16 V28" stroke="#1e366d" stroke-width="3" stroke-linecap="round"/>
+<g fill="#1e366d" opacity=".5"><circle cx="38" cy="48" r="3"/><circle cx="52" cy="48" r="3"/><circle cx="66" cy="48" r="3"/><circle cx="38" cy="62" r="3"/><circle cx="52" cy="62" r="3"/></g>
+<circle cx="66" cy="62" r="5" fill="#1b4f08"/>
+<path d="M102 34 H220 M102 58 H220 M102 82 H220 M102 106 H220 M102 130 H220" stroke="#1e366d" stroke-width="1.2" opacity=".18"/>
+<rect x="106" y="40" width="52" height="12" rx="3" fill="#1e366d"/>
+<rect x="138" y="64" width="58" height="12" rx="3" fill="#1b4f08"/>
+<rect x="118" y="88" width="46" height="12" rx="3" fill="#1e366d" opacity=".7"/>
+<rect x="160" y="112" width="54" height="12" rx="3" fill="#1b4f08" opacity=".8"/>
+<rect x="28" y="94" width="58" height="48" rx="4" fill="#fff" stroke="#1e366d" stroke-width="2"/>
+<path d="M38 106 H76 M38 116 H66" stroke="#1e366d" stroke-width="2" opacity=".45"/>
+<circle cx="70" cy="130" r="8" fill="none" stroke="#1b4f08" stroke-width="2.5"/>
+</svg>

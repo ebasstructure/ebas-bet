@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | EBAS</title>
+  <meta name="description" content="EBAS, bureau d&#x27;études structure et maîtrise d&#x27;œuvre : béton armé, charpente bois et métallique, structures mixtes, rénovation, réhabilitation et diagnostic.">
+  <meta name="theme-color" content="#1e366d">
+  <meta property="og:title" content="Contact | EBAS">
+  <meta property="og:description" content="EBAS, bureau d&#x27;études structure et maîtrise d&#x27;œuvre : béton armé, charpente bois et métallique, structures mixtes, rénovation, réhabilitation et diagnostic.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://ebas-ingenierie.fr/assets/hero.webp">
+  <link rel="icon" href="assets/logo-ebas.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cinzel+Decorative:wght@400;700&family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+
+  <a class="skip-link" href="#contenu" data-i18n="skip">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="container-wide header-inner">
+      <a class="brand" href="index.html" data-i18n-aria="brand.aria" aria-label="EBAS, retour à l&#x27;accueil">
+        <img src="assets/logo-ebas.jpg" alt="Logo EBAS" width="56" height="56">
+        <span class="brand-text">
+          <span class="brand-name">EBAS</span>
+          <span class="brand-sub" data-i18n="brand.sub">Bureau d&#x27;études structure</span>
+        </span>
+      </a>
+
+      <nav id="menu" class="site-nav" data-i18n-aria="nav.aria" aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="a-propos.html" data-i18n="nav.about">À propos</a></li>
+          <li><a href="bureau-etudes.html" data-i18n="nav.bet">Bureau d&#x27;étude</a></li>
+          <li><a href="maitrise-oeuvre.html" data-i18n="nav.moe">Maître d&#x27;œuvre</a></li>
+          <li><a href="realisations.html" data-i18n="nav.work">Réalisations</a></li>
+          <li><a href="contact.html" aria-current="page" data-i18n="nav.contact">Nous contacter</a></li>
+        </ul>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Langue / Language / Idioma">
+        <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" data-i18n-aria="nav.toggle" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="section">
+      <div class="container">
+        <h1 class="page-title" data-i18n="contact.title">Nous contacter</h1>
+        <span class="title-bar" aria-hidden="true"></span>
+        <p class="page-sub" data-i18n="contact.sub">Discutons de votre prochain projet</p>
+        <div class="contact-grid">
+          <form class="contact-form" action="https://formspree.io/f/mnpdgpzr" method="POST">
+            <label><span data-i18n="form.name">Nom et prénom</span><input type="text" name="nom" autocomplete="name" required></label>
+            <label><span data-i18n="form.email">Email</span><input type="email" name="email" autocomplete="email" required></label>
+            <label><span data-i18n="form.phone">Téléphone (facultatif)</span><input type="tel" name="telephone" autocomplete="tel"></label>
+            <label><span data-i18n="form.type">Type de projet</span>
+              <select name="projet">
+                <option value="" data-i18n="form.choose">Choisir…</option>
+                <option data-i18n="form.opt1">Maîtrise d'œuvre</option>
+                <option data-i18n="form.opt2">Études structure (conception / exécution)</option>
+                <option data-i18n="form.opt3">Rénovation / réhabilitation</option>
+                <option data-i18n="form.opt4">Diagnostic</option>
+                <option data-i18n="form.opt5">Autre</option>
+              </select>
+            </label>
+            <label><span data-i18n="form.message">Message</span><textarea name="message" rows="6" required></textarea></label>
+            <button type="submit" class="btn btn-primary" data-i18n="form.submit">Envoyer</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+
+          <aside class="contact-info">
+            <div class="info-block">
+              <h2 class="info-title" data-i18n="contact.phoneLabel">Téléphone</h2>
+              <p><a href="tel:+33685195730">+33 6 85 19 57 30</a><br><a href="tel:+33651884672">+33 6 51 88 46 72</a></p>
+            </div>
+            <div class="info-block">
+              <h2 class="info-title" data-i18n="contact.emailLabel">Email</h2>
+              <p><a href="mailto:ebas.contact@gmail.com">ebas.contact@gmail.com</a></p>
+            </div>
+            <div class="info-block">
+              <h2 class="info-title" data-i18n="contact.hq">Siège social</h2>
+              <address>Appartement 2B<br>24 rue Voltaire<br>78390 Bois-d'Arcy</address>
+              <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=24+rue+Voltaire+78390+Bois-d%27Arcy" target="_blank" rel="noopener" data-i18n="contact.directions">Itinéraire</a>
+            </div>
+            <div class="info-block">
+              <h2 class="info-title" data-i18n="contact.riviera">Agence Côte d'Azur</h2>
+              <address>213 voie Julia<br>06250 Mougins</address>
+              <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=213+voie+Julia+06250+Mougins" target="_blank" rel="noopener" data-i18n="contact.directions">Itinéraire</a>
+            </div>
+          </aside>
+        </div>
+
+        <div class="maps">
+          <div class="map"><iframe data-i18n-title="contact.mapHq" title="Carte : siège social d&#x27;EBAS à Bois-d&#x27;Arcy" src="https://www.google.com/maps?q=24+rue+Voltaire+78390+Bois-d%27Arcy&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+          <div class="map"><iframe data-i18n-title="contact.mapRiviera" title="Carte : agence Côte d&#x27;Azur d&#x27;EBAS" src="https://www.google.com/maps?q=213+voie+Julia+06250+Mougins&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-wide footer-inner">
+      <p data-i18n="footer.rights">© 2026 EBAS – Ecology Building Art Sustainable. Tous droits réservés.</p>
+      <p class="footer-links"><a href="a-propos.html" data-i18n="nav.about">À propos</a> · <a href="bureau-etudes.html" data-i18n="nav.bet">Bureau d&#x27;étude</a> · <a href="maitrise-oeuvre.html" data-i18n="nav.moe">Maître d&#x27;œuvre</a> · <a href="realisations.html" data-i18n="nav.work">Réalisations</a> · <a href="contact.html" data-i18n="nav.contact">Nous contacter</a></p>
+      <p><a href="mentions-legales.html" data-i18n="footer.legal">Mentions légales</a></p>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" aria-label="Image">
+    <button type="button" class="lightbox-close" data-i18n-aria="lightbox.close" aria-label="Fermer">×</button>
+    <img src="" alt="">
+  </dialog>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

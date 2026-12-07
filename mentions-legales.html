@@ -4,22 +4,61 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mentions légales | EBAS</title>
-  <meta name="robots" content="noindex">
+  <meta name="description" content="EBAS, bureau d&#x27;études structure et maîtrise d&#x27;œuvre : béton armé, charpente bois et métallique, structures mixtes, rénovation, réhabilitation et diagnostic.">
+  <meta name="theme-color" content="#1e366d">
+  <meta property="og:title" content="Mentions légales | EBAS">
+  <meta property="og:description" content="EBAS, bureau d&#x27;études structure et maîtrise d&#x27;œuvre : béton armé, charpente bois et métallique, structures mixtes, rénovation, réhabilitation et diagnostic.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://ebas-ingenierie.fr/assets/hero.webp">
+  <link rel="icon" href="assets/logo-ebas.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cinzel+Decorative:wght@400;700&family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body data-page="legal">
+
+  <a class="skip-link" href="#contenu" data-i18n="skip">Aller au contenu</a>
+
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html">
+    <div class="container-wide header-inner">
+      <a class="brand" href="index.html" data-i18n-aria="brand.aria" aria-label="EBAS, retour à l&#x27;accueil">
         <img src="assets/logo-ebas.jpg" alt="Logo EBAS" width="56" height="56">
-        <span class="brand-text"><span class="brand-name">EBAS</span><span class="brand-sub">Bureau d'études structure</span></span>
+        <span class="brand-text">
+          <span class="brand-name">EBAS</span>
+          <span class="brand-sub" data-i18n="brand.sub">Bureau d&#x27;études structure</span>
+        </span>
       </a>
+
+      <nav id="menu" class="site-nav" data-i18n-aria="nav.aria" aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="a-propos.html" data-i18n="nav.about">À propos</a></li>
+          <li><a href="bureau-etudes.html" data-i18n="nav.bet">Bureau d&#x27;étude</a></li>
+          <li><a href="maitrise-oeuvre.html" data-i18n="nav.moe">Maître d&#x27;œuvre</a></li>
+          <li><a href="realisations.html" data-i18n="nav.work">Réalisations</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Nous contacter</a></li>
+        </ul>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Langue / Language / Idioma">
+        <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" data-i18n-aria="nav.toggle" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </header>
-  <main class="section">
-    <div class="container narrow prose">
-      <h1 class="section-title">Mentions légales</h1>
-      <p><strong>Éditeur du site :</strong> EBAS, bureau d'études structure, Appartement 2B, 24 rue Voltaire, 78390 Bois-d'Arcy.</p>
+
+  <main id="contenu">
+    <section class="section">
+      <div class="container narrow prose legal" lang="fr">
+        <h1 class="page-title">Mentions légales</h1>
+        <span class="title-bar" aria-hidden="true"></span>
+      <p><strong>Éditeur du site :</strong> EBAS, bureau d'études structure et maîtrise d'œuvre, Appartement 2B, 24 rue Voltaire, 78390 Bois-d'Arcy.</p>
       <p><strong>Dénomination :</strong> Ecology Building Art Sustainable (sigle EBAS), société par actions simplifiée à mission, au capital social de 100 €.</p>
       <p><strong>Immatriculation :</strong> RCS Versailles, n° 130 396 807 (SIREN 130 396 807), immatriculation du 02/10/2026. Numéro d'identification européen : FR7803.130396807.</p>
       <p><strong>Numéro de TVA intracommunautaire :</strong> [À COMPLÉTER si applicable]</p>
@@ -28,8 +67,25 @@
       <p><strong>Contact :</strong> ebas.contact@gmail.com, +33 6 85 19 57 30 ou +33 6 51 88 46 72.</p>
       <p><strong>Propriété intellectuelle :</strong> les textes, logos et visuels présentés sur ce site sont la propriété d'EBAS, sauf mention contraire. Toute reproduction sans autorisation est interdite.</p>
       <p><strong>Données personnelles :</strong> les informations transmises via le formulaire de contact servent uniquement à répondre à votre demande. [Préciser le responsable de traitement et les modalités d'exercice des droits.]</p>
-      <p><a href="index.html">Retour à l'accueil</a></p>
-    </div>
+        <p><a href="index.html">Retour à l'accueil</a></p>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container-wide footer-inner">
+      <p data-i18n="footer.rights">© 2026 EBAS – Ecology Building Art Sustainable. Tous droits réservés.</p>
+      <p class="footer-links"><a href="a-propos.html" data-i18n="nav.about">À propos</a> · <a href="bureau-etudes.html" data-i18n="nav.bet">Bureau d&#x27;étude</a> · <a href="maitrise-oeuvre.html" data-i18n="nav.moe">Maître d&#x27;œuvre</a> · <a href="realisations.html" data-i18n="nav.work">Réalisations</a> · <a href="contact.html" data-i18n="nav.contact">Nous contacter</a></p>
+      <p><a href="mentions-legales.html" data-i18n="footer.legal">Mentions légales</a></p>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" aria-label="Image">
+    <button type="button" class="lightbox-close" data-i18n-aria="lightbox.close" aria-label="Fermer">×</button>
+    <img src="" alt="">
+  </dialog>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>

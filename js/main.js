@@ -1,81 +1,71 @@
 (function () {
   'use strict';
 
-  // Année du pied de page
-  var annee = document.getElementById('annee');
-  if (annee) annee.textContent = new Date().getFullYear();
+  var t = function (k) { return window.t ? window.t(k) : k; };
 
-  // Menu mobile
+  // Menu mobile (ouverture uniquement au clic)
   var toggle = document.querySelector('.nav-toggle');
   var nav = document.getElementById('menu');
   if (toggle && nav) {
+    var setOpen = function (open) {
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', t(open ? 'nav.close' : 'nav.toggle'));
+      nav.classList.toggle('open', open);
+    };
     toggle.addEventListener('click', function () {
-      var ouvert = toggle.getAttribute('aria-expanded') === 'true';
-      toggle.setAttribute('aria-expanded', String(!ouvert));
-      nav.classList.toggle('open', !ouvert);
+      setOpen(toggle.getAttribute('aria-expanded') !== 'true');
     });
-    nav.querySelectorAll('a').forEach(function (lien) {
-      lien.addEventListener('click', function () {
-        toggle.setAttribute('aria-expanded', 'false');
-        nav.classList.remove('open');
-      });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') setOpen(false);
     });
   }
 
-  // Lien actif selon la section visible
-  var liens = document.querySelectorAll('.site-nav a[href^="#"]');
-  if ('IntersectionObserver' in window && liens.length) {
-    var parId = {};
-    liens.forEach(function (lien) { parId[lien.getAttribute('href').slice(1)] = lien; });
-    var observer = new IntersectionObserver(function (entrees) {
-      entrees.forEach(function (e) {
-        if (e.isIntersecting && parId[e.target.id]) {
-          liens.forEach(function (l) { l.classList.remove('active'); });
-          parId[e.target.id].classList.add('active');
-        }
+  // Agrandissement des images (sans quitter la page)
+  var box = document.querySelector('.lightbox');
+  if (box && typeof box.showModal === 'function') {
+    var img = box.querySelector('img');
+    document.querySelectorAll('a.zoom').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        e.preventDefault();
+        var inner = a.querySelector('img');
+        img.src = a.getAttribute('href');
+        img.alt = inner ? inner.alt : '';
+        box.showModal();
       });
-    }, { rootMargin: '-45% 0px -50% 0px' });
-    Object.keys(parId).forEach(function (id) {
-      var section = document.getElementById(id);
-      if (section) observer.observe(section);
     });
+    box.querySelector('.lightbox-close').addEventListener('click', function () { box.close(); });
+    box.addEventListener('click', function (e) { if (e.target === box) box.close(); });
   }
 
-  // Formulaire de contact
+  // Formulaire de contact (Formspree)
   var form = document.querySelector('.contact-form');
   if (form) {
     var statut = form.querySelector('.form-status');
     form.addEventListener('submit', function (evt) {
       evt.preventDefault();
-      if (!form.checkValidity()) {
-        form.reportValidity();
-        return;
-      }
+      if (!form.checkValidity()) { form.reportValidity(); return; }
       if (form.action.indexOf('VOTRE_ID') !== -1) {
         statut.className = 'form-status error';
-        statut.textContent = window.t('form.notConfigured');
+        statut.textContent = t('form.notConfigured');
         return;
       }
       var bouton = form.querySelector('button[type="submit"]');
       bouton.disabled = true;
       statut.className = 'form-status';
-      statut.textContent = window.t('form.sending');
+      statut.textContent = t('form.sending');
 
       fetch(form.action, {
         method: 'POST',
         body: new FormData(form),
         headers: { Accept: 'application/json' }
-      }).then(function (reponse) {
-        if (reponse.ok) {
-          form.reset();
-          statut.className = 'form-status ok';
-          statut.textContent = window.t('form.success');
-        } else {
-          throw new Error('HTTP ' + reponse.status);
-        }
+      }).then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        form.reset();
+        statut.className = 'form-status ok';
+        statut.textContent = t('form.success');
       }).catch(function () {
         statut.className = 'form-status error';
-        statut.textContent = window.t('form.error');
+        statut.textContent = t('form.error');
       }).finally(function () {
         bouton.disabled = false;
       });

@@ -3,40 +3,41 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>EBAS | Bureau d'études structure – béton armé, charpente métallique et bois</title>
-  <meta name="description" content="EBAS, bureau d'études structure : conception et exécution en béton armé, charpente métallique et bois, maîtrise d'œuvre, rénovation et réhabilitation.">
-  <meta name="theme-color" content="#1e3a6e">
-  <meta property="og:title" content="EBAS | Bureau d'études structure">
-  <meta property="og:description" content="Conception, exécution, maîtrise d'œuvre, rénovation et réhabilitation de structures.">
+  <title>EBAS | Bureau d&#x27;études structure &amp; maîtrise d&#x27;œuvre</title>
+  <meta name="description" content="EBAS, bureau d&#x27;études structure et maîtrise d&#x27;œuvre : béton armé, charpente bois et métallique, structures mixtes, rénovation, réhabilitation et diagnostic.">
+  <meta name="theme-color" content="#1e366d">
+  <meta property="og:title" content="EBAS | Bureau d&#x27;études structure &amp; maîtrise d&#x27;œuvre">
+  <meta property="og:description" content="EBAS, bureau d&#x27;études structure et maîtrise d&#x27;œuvre : béton armé, charpente bois et métallique, structures mixtes, rénovation, réhabilitation et diagnostic.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/logo-ebas.jpg">
+  <meta property="og:image" content="https://ebas-ingenierie.fr/assets/hero.webp">
   <link rel="icon" href="assets/logo-ebas.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cinzel+Decorative:wght@400;700&family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/i18n.css">
 </head>
-<body>
+<body data-page="home">
 
   <a class="skip-link" href="#contenu" data-i18n="skip">Aller au contenu</a>
 
-  <header class="site-header" id="haut">
-    <div class="container header-inner">
-      <a class="brand" href="#haut" data-i18n-aria="brand.aria" aria-label="EBAS, retour en haut de page">
+  <header class="site-header">
+    <div class="container-wide header-inner">
+      <a class="brand" href="index.html" data-i18n-aria="brand.aria" aria-label="EBAS, retour à l&#x27;accueil">
         <img src="assets/logo-ebas.jpg" alt="Logo EBAS" width="56" height="56">
         <span class="brand-text">
           <span class="brand-name">EBAS</span>
-          <span class="brand-sub" data-i18n="brand.sub">Bureau d'études structure</span>
+          <span class="brand-sub" data-i18n="brand.sub">Bureau d&#x27;études structure</span>
         </span>
       </a>
 
-      <nav id="menu" class="site-nav" aria-label="Navigation principale">
+      <nav id="menu" class="site-nav" data-i18n-aria="nav.aria" aria-label="Navigation principale">
         <ul>
-          <li><a href="#intro" data-i18n="nav.home">Accueil</a></li>
-          <li><a href="#apropos" data-i18n="nav.about">À propos</a></li>
-          <li><a href="#services" data-i18n="nav.services">Nos services</a></li>
-          <li><a href="#contact" data-i18n="nav.contact">Nous contacter</a></li>
+          <li><a href="index.html" aria-current="page" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="a-propos.html" data-i18n="nav.about">À propos</a></li>
+          <li><a href="bureau-etudes.html" data-i18n="nav.bet">Bureau d&#x27;étude</a></li>
+          <li><a href="maitrise-oeuvre.html" data-i18n="nav.moe">Maître d&#x27;œuvre</a></li>
+          <li><a href="realisations.html" data-i18n="nav.work">Réalisations</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Nous contacter</a></li>
         </ul>
       </nav>
 
@@ -46,209 +47,70 @@
         <button type="button" data-lang="es" aria-pressed="false">ES</button>
       </div>
 
-      <button class="nav-toggle" aria-expanded="false" aria-controls="menu" data-i18n-aria="nav.toggle" aria-label="Ouvrir le menu">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" data-i18n-aria="nav.toggle" aria-label="Ouvrir le menu">
         <span></span><span></span><span></span>
       </button>
     </div>
   </header>
 
   <main id="contenu">
-
-    <section class="hero" id="intro">
-      <video class="hero-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1">
-        <source src="assets/hero.mp4" type="video/mp4">
-      </video>
-      <div class="hero-shade" aria-hidden="true"></div>
-      <div class="container hero-content">
-        <h1 data-i18n-html="hero.title">
-          <span class="accent">Unis</span> pour bâtir<br>
-          l'art de <span class="accent italic">demain</span>
+    <section class="hero" aria-labelledby="slogan">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-layer hero-sketch"></div>
+        <div class="hero-layer hero-photo"></div>
+        <div class="hero-shade"></div>
+      </div>
+      <script>
+        (function () {
+          var h = document.currentScript.parentNode;
+          if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            h.classList.add('is-animating');
+            window.__heroStart = performance.now();
+          } else {
+            h.classList.add('is-done');
+          }
+        })();
+      </script>
+      <div class="hero-content">
+        <h1 class="slogan" id="slogan" lang="fr" aria-label="Unis pour bâtir l'art de demain">
+          <span class="line" aria-hidden="true"><span class="w-green">Unis</span> pour <span class="paint" data-paint="B">B</span>âtir</span>
+          <span class="line" aria-hidden="true">l'<span class="paint" data-paint="A">A</span>rt de <span class="w-green">demain</span></span>
         </h1>
-        <p class="hero-lead" data-i18n="hero.lead">Conception, exécution et rénovation de structures alliant rigueur technique et esthétique.</p>
-        <a class="btn btn-primary" href="#contact" data-i18n="hero.cta">Nous contacter</a>
-      </div>
-    </section>
-
-    <section class="section" id="apropos">
-      <div class="container narrow">
-        <h2 class="section-title" data-i18n="about.title">À propos d'EBAS</h2>
-        <p class="section-sub" data-i18n="about.sub">Bureau d'Études Structures &amp; Maîtrise d'Œuvre Complète</p>
-
-        <div class="prose">
-          <p data-i18n="about.intro">EBAS (Ecology Building Art Sustainable) est un bureau d'études techniques et de maîtrise d'œuvre dédié à la conception, au dimensionnement et au pilotage d'ouvrages durables, sûrs et optimisés. Alliant rigueur scientifique, culture constructive et sens du détail, nous accompagnons nos clients depuis les premières études jusqu'à la livraison finale de leurs projets.</p>
-
-          <h3 class="prose-h" data-i18n="about.missionT">Notre mission</h3>
-          <p data-i18n="about.mission">Notre mission est de garantir la stabilité, la sécurité et la pérennité des constructions tout en optimisant les choix techniques, économiques et environnementaux. Nous intervenons aussi bien en conception qu'en exécution, en neuf comme en réhabilitation, et assurons également des missions de maîtrise d'œuvre complète pour offrir à nos clients un pilotage global, fluide et cohérent.</p>
-
-          <h3 class="prose-h" data-i18n="about.expT">Nos expertises</h3>
-          <p><strong data-i18n="about.exp1t">Bureau d'Études Structures (Conception &amp; Exécution) :</strong> <span data-i18n="about.exp1x">Nous réalisons les études structurelles en béton armé, charpente métallique et structure bois, de la conception amont (faisabilité, APS, APD) jusqu'aux études d'exécution (PRO, DCE, notes de calcul, modélisation BIM et plans d'exécution) selon les normes en vigueur (Eurocodes).</span></p>
-          <p><strong data-i18n="about.exp2t">Maîtrise d'Œuvre Complète (MOE) :</strong> <span data-i18n="about.exp2x">Nous prenons en charge le pilotage global de vos opérations de construction ou de rénovation, de l'analyse technique initiale et l'économie de la construction jusqu'à la direction de l'exécution des travaux (DET), la coordination, la gestion des interfaces et l'accompagnement à la réception (OPR).</span></p>
-
-          <h3 class="prose-h" data-i18n="about.approachT">Notre approche</h3>
-          <p data-i18n="about.approach">Chez EBAS, nous considérons que la performance technique et la qualité architecturale vont de pair. En travaillant en étroite collaboration avec les maîtres d'ouvrage, architectes, partenaires et entreprises du bâtiment, nous transformons les contraintes techniques en solutions fiables, constructibles et pérennes.</p>
+        <span class="slogan-bar" aria-hidden="true"></span>
+        <p class="hero-lead" data-i18n="hero.lead">Nous réunissons des compétences complémentaires en maîtrise d'œuvre et en ingénierie structure pour concevoir et piloter vos projets avec une vision globale. De la maîtrise des coûts et des délais à l'exigence de qualité, nous apportons des solutions fiables, optimisées et adaptées aux réalités du chantier.</p>
+        <div class="hero-actions">
+          <a class="hbtn hbtn-moe" href="maitrise-oeuvre.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 18h19M4.5 18v-1.5a7.5 7.5 0 0 1 15 0V18M9.5 9.6V6.8a2.5 2.5 0 0 1 5 0v2.8M12 4.3v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="hero.btnMoe">Maîtrise d&#x27;œuvre</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="hbtn hbtn-bet" href="bureau-etudes.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 8 12 13l9.5-5L12 3zM2.5 12.5 12 17.5l9.5-5M2.5 16.5 12 21.5l9.5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="hero.btnBet">BET Structure</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
+        <a class="hbtn hbtn-contact" href="contact.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5C4.5 10.5 10.5 4.5 20 4c0 9.5-6 15.5-15.5 15.5zM4.5 19.5l9-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="hero.btnContact">Nous contacter</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+      <div class="brush" aria-hidden="true">
+        <svg viewBox="0 0 90 90"><g transform="translate(6 84) rotate(38)">
+          <path d="M-6 -34 L-4.5 -92 Q0 -99 4.5 -92 L6 -34 Z" fill="#8a5a2b"/>
+          <path d="M-3 -40 L-2 -88" stroke="#b07a45" stroke-width="1.4"/>
+          <rect x="-7.5" y="-36" width="15" height="13" rx="2" fill="#c3cbd4"/>
+          <path d="M-7.5 -30 H7.5" stroke="#8e98a3" stroke-width="1.2"/>
+          <path class="bristles" d="M0 0 C-5 -5 -8 -14 -7 -23 L7 -23 C8 -14 5 -5 0 0 Z"/>
+        </g></svg>
       </div>
     </section>
-
-    <section class="section section-alt" id="services">
-      <div class="container">
-        <h2 class="section-title" data-i18n="services.title">Nos services</h2>
-        <p class="section-sub" data-i18n="services.sub">De la conception à la livraison, un accompagnement complet</p>
-
-        <ul class="chips" data-i18n-aria="services.chipsAria" aria-label="Matériaux et domaines">
-          <li data-i18n="chips.1">Béton armé</li>
-          <li data-i18n="chips.2">Charpente métallique</li>
-          <li data-i18n="chips.3">Charpente bois</li>
-          <li data-i18n="chips.4">Hybride acier-béton</li>
-          <li data-i18n="chips.5">Bois-béton</li>
-          <li data-i18n="chips.6">Rénovation</li>
-        </ul>
-
-        <div class="cards">
-          <article class="card">
-            <div class="card-icon" aria-hidden="true">01</div>
-            <h3 data-i18n="card1.title">Conception</h3>
-            <p data-i18n="card1.p1">Solutions sur mesure en béton armé, charpente métallique et bois.</p>
-            <p data-i18n="card1.p2">Nos conceptions hybrides acier-béton et bois-béton allient robustesse et innovation pour des structures d'exception.</p>
-          </article>
-
-          <article class="card">
-            <div class="card-icon" aria-hidden="true">02</div>
-            <h3 data-i18n="card2.title">Exécution en béton armé</h3>
-            <p data-i18n="card2.intro">Pendant la phase d'exécution, nous réalisons :</p>
-            <ul>
-              <li><strong data-i18n="card2.l1t">Plans d'exécution précis</strong><span data-i18n="card2.l1x"> : plans de coffrage, de ferraillage et d'assemblage, pour une mise en œuvre conforme aux spécifications.</span></li>
-              <li><strong data-i18n="card2.l2t">Descente de charges</strong><span data-i18n="card2.l2x"> : analyse rigoureuse pour une répartition équilibrée des forces, garantissant la stabilité et la sécurité de la structure.</span></li>
-              <li><strong data-i18n="card2.l3t">Modélisation 3D avancée</strong><span data-i18n="card2.l3x"> : visualisation exacte du projet, pour faciliter la compréhension et la réalisation.</span></li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <div class="card-icon" aria-hidden="true">03</div>
-            <h3 data-i18n="card3.title">Maîtrise d'œuvre</h3>
-            <p data-i18n="card3.p1">Nous assurons le suivi technique de vos projets, en coordination avec les architectes, les entreprises et les autres intervenants.</p>
-          </article>
-
-          <article class="card">
-            <div class="card-icon" aria-hidden="true">04</div>
-            <h3 data-i18n="card4.title">Rénovation &amp; réhabilitation</h3>
-            <p data-i18n="card4.intro">Qu'il s'agisse d'une mise à jour ou d'une transformation profonde, notre savoir-faire couvre tout :</p>
-            <ul>
-              <li><strong data-i18n="card4.l1t">Rénovation légère</strong><span data-i18n="card4.l1x"> : second œuvre.</span></li>
-              <li><strong data-i18n="card4.l2t">Rénovation lourde</strong><span data-i18n="card4.l2x"> : redéfinition de la structure, des fondations aux escaliers.</span></li>
-              <li><strong data-i18n="card4.l3t">Tous types de constructions</strong><span data-i18n="card4.l3x"> : bâtiment classé ou monument historique, préservés et modernisés.</span></li>
-            </ul>
-          </article>
-        </div>
-
-        <h3 class="subhead" data-i18n="steps.title">Notre démarche</h3>
-        <ol class="steps">
-          <li class="step">
-            <span class="step-num">1</span>
-            <h4 data-i18n="steps.1.t">Étude</h4>
-            <p data-i18n="steps.1.p">Analyse du projet, des contraintes du site et des charges à reprendre.</p>
-          </li>
-          <li class="step">
-            <span class="step-num">2</span>
-            <h4 data-i18n="steps.2.t">Conception</h4>
-            <p data-i18n="steps.2.p">Dimensionnement et choix de la solution structurelle : béton armé, acier, bois ou hybride.</p>
-          </li>
-          <li class="step">
-            <span class="step-num">3</span>
-            <h4 data-i18n="steps.3.t">Exécution et suivi</h4>
-            <p data-i18n="steps.3.p">Plans d'exécution, descente de charges, modélisation 3D et accompagnement jusqu'à la réalisation.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="cta-band" aria-labelledby="cta-titre">
-      <div class="container cta-inner">
-        <div>
-          <h2 id="cta-titre" data-i18n="cta.title">Vous avez un projet de structure ?</h2>
-          <p data-i18n="cta.text">Parlons de votre bâtiment, de sa rénovation ou de votre futur chantier.</p>
-        </div>
-        <a class="btn btn-light" href="#contact" data-i18n="nav.contact">Nous contacter</a>
-      </div>
-    </section>
-
-    <section class="section" id="contact">
-      <div class="container">
-        <h2 class="section-title" data-i18n="contact.title">Nous contacter</h2>
-        <p class="section-sub" data-i18n="contact.sub">Discutons de votre prochain projet</p>
-
-        <div class="contact-grid">
-          <form class="contact-form" action="https://formspree.io/f/mnpdgpzr" method="POST">
-            <label>
-              <span data-i18n="form.name">Nom et prénom</span>
-              <input type="text" name="nom" autocomplete="name" required>
-            </label>
-            <label>
-              <span data-i18n="form.email">Email</span>
-              <input type="email" name="email" autocomplete="email" required>
-            </label>
-            <label>
-              <span data-i18n="form.phone">Téléphone (facultatif)</span>
-              <input type="tel" name="telephone" autocomplete="tel">
-            </label>
-            <label>
-              <span data-i18n="form.type">Type de projet</span>
-              <select name="projet">
-                <option value="" data-i18n="form.choose">Choisir…</option>
-                <option data-i18n="form.opt1">Nouveau projet (conception)</option>
-                <option data-i18n="form.opt2">Exécution béton armé</option>
-                <option data-i18n="form.opt3">Maîtrise d'œuvre</option>
-                <option data-i18n="form.opt4">Rénovation / réhabilitation</option>
-                <option data-i18n="form.opt5">Autre</option>
-              </select>
-            </label>
-            <label>
-              <span data-i18n="form.message">Message</span>
-              <textarea name="message" rows="5" required></textarea>
-            </label>
-            <button type="submit" class="btn btn-primary" data-i18n="form.submit">Envoyer</button>
-            <p class="form-status" role="status" aria-live="polite"></p>
-          </form>
-
-          <aside class="contact-info">
-            <h3 data-i18n="contact.address">Adresse</h3>
-            <address>
-              Appartement 2B<br>
-              24 rue Voltaire<br>
-              78390 Bois-d'Arcy
-            </address>
-            <p class="contact-line"><span data-i18n="contact.phoneLabel">Téléphone :</span>
-              <a href="tel:+33685195730">+33 6 85 19 57 30</a> ·
-              <a href="tel:+33651884672">+33 6 51 88 46 72</a>
-            </p>
-            <p class="contact-line"><span data-i18n="contact.emailLabel">Email :</span>
-              <a href="mailto:ebas.contact@gmail.com">ebas.contact@gmail.com</a>
-            </p>
-            <div class="map">
-              <iframe
-                data-i18n-title="contact.mapTitle"
-                title="Localisation d'EBAS sur Google Maps"
-                src="https://www.google.com/maps?q=24+rue+Voltaire+78390+Bois-d%27Arcy&amp;output=embed"
-                loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"></iframe>
-            </div>
-            <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=24+rue+Voltaire+78390+Bois-d%27Arcy" target="_blank" rel="noopener" data-i18n="contact.directions">Itinéraire</a>
-          </aside>
-        </div>
-      </div>
-    </section>
-
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p data-i18n="footer.rights">© {year} EBAS, bureau d'études structure. Tous droits réservés.</p>
-      <p class="footer-links"><a href="#apropos" data-i18n="footer.about">À propos</a> · <a href="#services" data-i18n="footer.services">Services</a> · <a href="#contact" data-i18n="footer.contact">Contact</a></p>
+    <div class="container-wide footer-inner">
+      <p data-i18n="footer.rights">© 2026 EBAS – Ecology Building Art Sustainable. Tous droits réservés.</p>
+      <p class="footer-links"><a href="a-propos.html" data-i18n="nav.about">À propos</a> · <a href="bureau-etudes.html" data-i18n="nav.bet">Bureau d&#x27;étude</a> · <a href="maitrise-oeuvre.html" data-i18n="nav.moe">Maître d&#x27;œuvre</a> · <a href="realisations.html" data-i18n="nav.work">Réalisations</a> · <a href="contact.html" data-i18n="nav.contact">Nous contacter</a></p>
       <p><a href="mentions-legales.html" data-i18n="footer.legal">Mentions légales</a></p>
     </div>
   </footer>
 
+  <dialog class="lightbox" aria-label="Image">
+    <button type="button" class="lightbox-close" data-i18n-aria="lightbox.close" aria-label="Fermer">×</button>
+    <img src="" alt="">
+  </dialog>
+
   <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/hero.js"></script>
 </body>
 </html>
